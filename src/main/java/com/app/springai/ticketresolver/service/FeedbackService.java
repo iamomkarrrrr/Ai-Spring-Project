@@ -1,4 +1,13 @@
 package com.app.springai.ticketresolver.service;
 
-public class FeedbackService {
+
+import com.app.springai.ticketresolver.resdto.FeedbackResponse;
+
+import java.util.List;
+
+public interface FeedbackService {
+
+    void saveFeedback();
+
+    List<FeedbackResponse> getFedback();
 }

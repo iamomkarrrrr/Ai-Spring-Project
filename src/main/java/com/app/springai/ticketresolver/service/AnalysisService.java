@@ -1,4 +1,10 @@
 package com.app.springai.ticketresolver.service;
 
-public class AnalysisService {
+import com.app.springai.ticketresolver.resdto.AnalysisResponse;
+
+public interface AnalysisService {
+    AnalysisResponse analysisIssue();
+
+    AnalysisResponse regenerateAnalysis();
 }
+
